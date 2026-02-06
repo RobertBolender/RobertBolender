@@ -6,8 +6,8 @@ The goal of a [human user guide](https://github.com/matthewmccullough/human-inte
 - Hi! I'm Robert. I'm a Senior Software Engineer on the Secret Scanning team at GitHub.
 
 ### Personal Life
-- I live in Bellingham, WA (PST/PDT) with my wife Elvira (pronounced El-vee-ra) and our 2-year-old son Daniel.
-- I grew up in Austin, Texas and met my wife at Bible College in Kyiv, Ukraine. We've now been married 10 years and have lived in Washington State for the last 7 years.
+- I live in Bellingham, WA (PST/PDT) with my wife Elvira (pronounced El-vee-ra) and our 3-year-old son Daniel.
+- I grew up in Austin, Texas and met my wife at Bible College in Kyiv, Ukraine. We've now been married 11 years and have lived in Washington State for the last 8 years.
 
 ### Work life
 - I haven't had any formal education in programming or software development. Looking back, this path worked well for me and I have no regrets. I've always enjoyed learning on-the-job and learning by doing.
@@ -15,7 +15,7 @@ The goal of a [human user guide](https://github.com/matthewmccullough/human-inte
   - 3 years of front-end development and Perl scripting
   - 3 years of WordPress/WooCommerce development at a design/development agency
   - 4 years of full-stack development with C# and React
-  - 3 years (and counting!) of full-stack development with Go, Ruby on Rails, and React
+  - 4 years (and counting!) of full-stack development with Go, Ruby on Rails, and React
 - Some highlights of projects I've shipped so far in my 3 years at GitHub:
   - Added a feature for storing detected secrets in encrypted form to unblock several improved user experiences ([changelog](https://github.blog/changelog/2022-10-24-secret-scanning/))
   - Added support for non-provider patterns (such as SSH keys) where previously we only had patterns for secrets connected to a partner (either GitHub or a third party) ([changelog](https://github.blog/changelog/2023-11-06-secret-scanning-expands-detection-to-include-non-provider-patterns-beta))
@@ -32,8 +32,7 @@ The goal of a [human user guide](https://github.com/matthewmccullough/human-inte
 * When people don't show up to meetings without communication
 * When people add calendar events without sending invitations and/or without agendas
 * When people start a conversation with just ["hello"](https://nohello.net/en/)
-* "Group DMs" in Slack
-* Microsoft Teams
+* "Group DMs" in Slack or Teams
 
 ## About my colleagues
 
