@@ -6,8 +6,8 @@ The goal of a [human user guide](https://github.com/matthewmccullough/human-inte
 - Hi! I'm Robert. I'm a Senior Software Engineer on the Secret Scanning team at GitHub.
 
 ### Personal Life
-- I live in Bellingham, WA (PST/PDT) with my wife Elvira (pronounced El-vee-ra) and our 3-year-old son Daniel.
-- I grew up in Austin, Texas and met my wife at Bible College in Kyiv, Ukraine. We've now been married 11 years and have lived in Washington State for the last 8 years.
+- I live in Bellingham, WA (PST/PDT) with my wife Elvira (pronounced El-vee-ra) and our 4-year-old son Daniel.
+- I grew up in Austin, Texas and met my wife at Bible College in Kyiv, Ukraine. We've now been married 12 years and have lived in Washington State for the last 9 years.
 
 ### Work life
 - I haven't had any formal education in programming or software development. Looking back, this path worked well for me and I have no regrets. I've always enjoyed learning on-the-job and learning by doing.
